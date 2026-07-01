@@ -1,13 +1,14 @@
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { Home, History, PieChart } from 'lucide-react-native';
+import { Home, History, PieChart, Settings } from 'lucide-react-native';
 
 // Import Screens
 import HomeScreen from '../screens/HomeScreen';
 import AddExpenseScreen from '../screens/AddExpenseScreen';
 import HistoryScreen from '../screens/HistoryScreen';
 import StatsScreen from '../screens/StatsScreen';
+import SettingsScreen from '../screens/SettingsScreen';
 import { THEME } from '../utils/helpers';
 
 const Tab = createBottomTabNavigator();
@@ -72,6 +73,15 @@ function TabNavigator() {
           title: 'Statistiques',
           tabBarLabel: 'Stats',
           tabBarIcon: ({ color, size }) => <PieChart size={size} color={color} />,
+        }}
+      />
+      <Tab.Screen
+        name="Settings"
+        component={SettingsScreen}
+        options={{
+          title: 'Paramètres',
+          tabBarLabel: 'Paramètres',
+          tabBarIcon: ({ color, size }) => <Settings size={size} color={color} />,
         }}
       />
     </Tab.Navigator>

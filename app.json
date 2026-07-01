@@ -19,16 +19,21 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.patrickamavi.atchaibai",
+      "buildNumber": "1.0.0",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
       "package": "com.patrickamavi.atchaibai",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#0F0F12",
         "foregroundImage": "./assets/logoapp_square.png"
-      }
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
