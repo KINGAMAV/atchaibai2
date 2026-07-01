@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Atchaibai",
+    "slug": "atchaibai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logoapp_square.png",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0F0F12",
+          "image": "./assets/logoapp.png",
+          "imageWidth": 300
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.patrickamavi.atchaibai",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.patrickamavi.atchaibai",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F12",
+        "foregroundImage": "./assets/logoapp_square.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9bcdba39-7c78-40af-9d19-b23471711e73"
+      }
+    }
+  }
+}
